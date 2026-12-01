@@ -1,0 +1,57 @@
+{"id": "q01", "question": "Which proposal added a way to assign a value to a variable inside an expression, nicknamed the walrus?", "gold_peps": [572]}
+{"id": "q02", "question": "Where were formatted string literals with expressions inside braces introduced?", "gold_peps": [498]}
+{"id": "q03", "question": "Which document defined the original standard syntax and semantics for type hints in function signatures?", "gold_peps": [484]}
+{"id": "q04", "question": "Which proposal made coroutines native with dedicated async and await keywords?", "gold_peps": [492]}
+{"id": "q05", "question": "Which proposal introduced a decorator that generates __init__ and __repr__ for classes that mostly hold data?", "gold_peps": [557]}
+{"id": "q06", "question": "Where is structural pattern matching with match and case specified, motivated or taught?", "gold_peps": [634, 635, 636]}
+{"id": "q07", "question": "Which proposal added a dedicated infix operator for matrix multiplication?", "gold_peps": [465]}
+{"id": "q08", "question": "What is the official style guide for Python code?", "gold_peps": [8]}
+{"id": "q09", "question": "Where are the guiding aphorisms like 'beautiful is better than ugly' written down?", "gold_peps": [20]}
+{"id": "q10", "question": "What are the conventions for writing docstrings?", "gold_peps": [257]}
+{"id": "q11", "question": "Which proposal allows underscores as visual separators in numeric literals?", "gold_peps": [515]}
+{"id": "q12", "question": "Which proposal lets functions declare parameters that can only be passed by position?", "gold_peps": [570]}
+{"id": "q13", "question": "Which proposal makes the global interpreter lock optional in CPython?", "gold_peps": [703]}
+{"id": "q14", "question": "Which proposal adds union operators to dict for merging and updating?", "gold_peps": [584]}
+{"id": "q15", "question": "Which proposal adds a compact syntax for declaring generic classes and functions with type parameters in brackets?", "gold_peps": [695]}
+{"id": "q16", "question": "Which proposal adds syntax for annotating module and class level variables?", "gold_peps": [526]}
+{"id": "q17", "question": "How do I annotate a method that returns an instance of its own class?", "gold_peps": [673]}
+{"id": "q18", "question": "Which proposal lets you type dictionaries with a fixed set of string keys and per-key value types?", "gold_peps": [589]}
+{"id": "q19", "question": "Where is static duck typing through structural subtyping protocols defined?", "gold_peps": [544]}
+{"id": "q20", "question": "Which proposal lets a type hint say a value must be one specific constant like 'r' or 'w'?", "gold_peps": [586]}
+{"id": "q21", "question": "How can I mark a name so a type checker forbids reassigning or overriding it?", "gold_peps": [591]}
+{"id": "q22", "question": "Which proposal allows writing union types as int | str?", "gold_peps": [604]}
+{"id": "q23", "question": "Which proposal added string methods to strip a prefix or a suffix?", "gold_peps": [616]}
+{"id": "q24", "question": "Which proposal brought IANA time zone support into the standard library?", "gold_peps": [615]}
+{"id": "q25", "question": "Where are exception groups and the except star syntax defined?", "gold_peps": [654]}
+{"id": "q26", "question": "What is the release schedule for Python 3.12?", "gold_peps": [693]}
+{"id": "q27", "question": "Which proposal lets a generator delegate part of its work to a subgenerator?", "gold_peps": [380]}
+{"id": "q28", "question": "Which proposal introduced the with statement for context managers?", "gold_peps": [343]}
+{"id": "q29", "question": "Which proposal first introduced generators and the yield statement?", "gold_peps": [255]}
+{"id": "q30", "question": "Which proposal introduced the @ decorator syntax for functions and methods?", "gold_peps": [318]}
+{"id": "q31", "question": "Which proposal introduced the str.format method for advanced string formatting?", "gold_peps": [3101]}
+{"id": "q32", "question": "Which proposal allows arguments that must be passed by keyword after a bare star?", "gold_peps": [3102]}
+{"id": "q33", "question": "Which proposal introduced abstract base classes and the abc module?", "gold_peps": [3119]}
+{"id": "q34", "question": "Which proposal allows multiple star unpackings in calls and in list, set and dict displays?", "gold_peps": [448]}
+{"id": "q35", "question": "Which proposals change annotations to be evaluated lazily or postponed?", "gold_peps": [563, 649]}
+{"id": "q36", "question": "Which proposal added an object-oriented filesystem path module to the standard library?", "gold_peps": [428]}
+{"id": "q37", "question": "Which module should I use to generate cryptographically strong tokens and passwords?", "gold_peps": [506]}
+{"id": "q38", "question": "Which proposal added a built-in function to drop into the debugger?", "gold_peps": [553]}
+{"id": "q39", "question": "Where are build system requirements in pyproject.toml specified?", "gold_peps": [518]}
+{"id": "q40", "question": "Where is project metadata like name, version and dependencies in pyproject.toml specified?", "gold_peps": [621]}
+{"id": "q41", "question": "Which proposal bundles the pip installer with Python installations?", "gold_peps": [453]}
+{"id": "q42", "question": "What is the built distribution format that replaces eggs?", "gold_peps": [427]}
+{"id": "q43", "question": "Which proposal added lightweight virtual environments to the standard library?", "gold_peps": [405]}
+{"id": "q44", "question": "Which proposal introduced the asyncio module for asynchronous IO?", "gold_peps": [3156]}
+{"id": "q45", "question": "How do I type a decorator that preserves the parameters of the function it wraps?", "gold_peps": [612]}
+{"id": "q46", "question": "Which proposal lets a user-defined function narrow a type in a type checker?", "gold_peps": [647]}
+{"id": "q47", "question": "Which proposal added a low-impact monitoring API for debuggers and profilers?", "gold_peps": [669]}
+{"id": "q48", "question": "Which proposal gives each subinterpreter its own GIL?", "gold_peps": [684]}
+{"id": "q49", "question": "Who governs Python after the BDFL stepped down, and how is the steering council elected?", "gold_peps": [13]}
+{"id": "q50", "question": "Which proposal set an annual release cycle for Python?", "gold_peps": [602]}
+{"id": "q51", "question": "Which proposal removed old, unmaintained modules from the standard library?", "gold_peps": [594]}
+{"id": "q52", "question": "How can individual TypedDict keys be marked required or not required?", "gold_peps": [655]}
+{"id": "q53", "question": "Which type lets APIs accept only literal strings to help prevent SQL injection?", "gold_peps": [675]}
+{"id": "q54", "question": "Which proposal added variadic generics with TypeVarTuple?", "gold_peps": [646]}
+{"id": "q55", "question": "Which decorator tells a type checker a method is meant to override a base class method?", "gold_peps": [698]}
+{"id": "q56", "question": "Where is the format for embedding dependency metadata in a single-file script defined?", "gold_peps": [723]}
+{"id": "q57", "question": "Which proposal added a copy-and-patch JIT compiler to CPython?", "gold_peps": [744]}

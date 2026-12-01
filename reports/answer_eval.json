@@ -1,0 +1,410 @@
+{
+  "summary": {
+    "questions": 57,
+    "gold_source_cited": 0.8246,
+    "mean_support_rate": 1.0,
+    "answers_with_dropped_claims": 0,
+    "second_retrieval_pass": 0
+  },
+  "rows": [
+    {
+      "id": "q01",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q02",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q03",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q04",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q05",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q06",
+      "gold_cited": false,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q07",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q08",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q09",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q10",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q11",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q12",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q13",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q14",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q15",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q16",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q17",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q18",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q19",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q20",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q21",
+      "gold_cited": false,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q22",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q23",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q24",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q25",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q26",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q27",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q28",
+      "gold_cited": false,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q29",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q30",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q31",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q32",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q33",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q34",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q35",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q36",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q37",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q38",
+      "gold_cited": false,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q39",
+      "gold_cited": false,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q40",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q41",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q42",
+      "gold_cited": false,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q43",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q44",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q45",
+      "gold_cited": false,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q46",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q47",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q48",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q49",
+      "gold_cited": false,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q50",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q51",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q52",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q53",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q54",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q55",
+      "gold_cited": true,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q56",
+      "gold_cited": false,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    },
+    {
+      "id": "q57",
+      "gold_cited": false,
+      "support_rate": 1.0,
+      "dropped": 0,
+      "retrieval_passes": 1
+    }
+  ]
+}
